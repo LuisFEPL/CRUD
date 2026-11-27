@@ -1,3 +1,4 @@
+## O nome desse arquivo é "agenda_contatos.py"
 global contacts
 contacts = {
         "contatos": [
