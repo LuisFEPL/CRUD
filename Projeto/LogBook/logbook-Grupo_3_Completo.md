@@ -520,11 +520,11 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 > ⚠️ O prazo vem **um dia depois da P2 (25/11)**. Os Campos 06 e 07 dependem de todo o Logbook: deixe-os para o final, mas **adiante o rascunho do 6c e do 7a/7b antes da Defesa (18/11)**.
 
 **Checklist do Grupo 3**
-- [ ] Registros dos Ciclos 09, 10, 11 e 12 com os 7 itens
-- [ ] Campo 05: duas revisões (Ciclos 09 e 12), blocos 5a a 5e
-- [ ] Campo 06: decisão autônoma, lacuna com plano, pergunta da banca com 5 linhas ou mais
-- [ ] Campo 07: 7a a 7e, com 3 objetos, 2 equívocos corrigidos e transferência
-- [ ] Coerência entre Campo 01 e Campo 07
+- [ X ] Registros dos Ciclos 09, 10, 11 e 12 com os 7 itens
+- [ X ] Campo 05: duas revisões (Ciclos 09 e 12), blocos 5a a 5e
+- [ X ] Campo 06: decisão autônoma, lacuna com plano, pergunta da banca com 5 linhas ou mais
+- [ X ] Campo 07: 7a a 7e, com 3 objetos, 2 equívocos corrigidos e transferência
+- [ X ] Coerência entre Campo 01 e Campo 07
 - [ ] Painel de acompanhamento completo
 
 ## 🔵 CICLO 09 — 21/10 — Atualização e exclusão: CRUD completo
@@ -546,13 +546,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 09 — 21/10
-1. **Desafio do ciclo (em 1 frase):** Aprender como implementar as operações de atualização e exclusão de registros, garantindo que os dados sejam manipulados corretamente e que o CRUD esteja funcional em todas as suas operações. 
-2. **O que implementei (commits / arquivos / links):** Desenvolvimento e aprimoramento das operações de atualização e exclusão de contatos, complementando as funcionalidades de cadastro, consulta, alteração e remoção da Agenda de Contatos.
-3. **Objeto(s) de conhecimento mobilizado(s):** CRUD (Create, Read, Update, Delete), manipulação de listas e dicionários, indexação, busca de registros, mutabilidade de estruturas de dados e estruturas condicionais para validação da existência de um contato.
-4. **Desvio ou erro encontrado + causa técnica:**  Não tive dificuldades nessa etapa.
-5. **Decisão de ajuste + fonte:** Não tive dificuldades nessa etapa.
-6. **Feedback recebido e o que mudei:** Não recebi feedbacks nessa etapa.
-7. **Próximo passo:** Melhorar a organização do código por meio da modularização, separando as funcionalidades em funções com responsabilidades específicas.
+1. **Desafio do ciclo (em 1 frase):**  Aprender como implementar as operações de atualização e exclusão de registros, garantindo que os dados sejam manipulados corretamente e que o CRUD esteja funcional em todas as suas operações. 
+2. **O que implementei (commits / arquivos / links):**  Desenvolvimento e aprimoramento das operações de atualização e exclusão de contatos, complementando as funcionalidades de cadastro, consulta, alteração e remoção da Agenda de Contatos.
+3. **Objeto(s) de conhecimento mobilizado(s):**  CRUD (Create, Read, Update, Delete), manipulação de listas e dicionários, indexação, busca de registros, mutabilidade de estruturas de dados e estruturas condicionais para validação da existência de um contato.
+4. **Desvio ou erro encontrado + causa técnica:**   Não tive dificuldades nessa etapa.
+5. **Decisão de ajuste + fonte:**  Não tive dificuldades nessa etapa.
+6. **Feedback recebido e o que mudei:**  Não recebi feedbacks nessa etapa.
+7. **Próximo passo:**  Melhorar a organização do código por meio da modularização, separando as funcionalidades em funções com responsabilidades específicas.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares
 *Adaptação do **Logbook do Time** (Apêndice C) para o CRUD individual. Documento atualizado pelo **revisor**. Cada decisão técnica relevante deve ter associado o objeto de conhecimento correspondente.*
@@ -565,45 +565,45 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 
 |                                   |                                                        |
 | --------------------------------- | ------------------------------------------------------ |
-| **Autor do CRUD revisado**        | José Guilherme                                         |
-| **Repositório revisado**          | https://github.com/josepaes23/Repository-academic-CRUD |
-| **Revisor**                       | Luis Felipe Everton Pinheiro Lopes                     |
-| **Unidade curricular / Semestre** | Algoritmos e Programação · 2026.2                      |
-| **Ciclo / data**                  | _Ciclo 09 · 21/10_                                     |
+| **Autor do CRUD revisado**        |  José Guilherme                                         |
+| **Repositório revisado**          |  https://github.com/josepaes23/Repository-academic-CRUD |
+| **Revisor**                       |  Luis Felipe Everton Pinheiro Lopes                     |
+| **Unidade curricular / Semestre** |  Algoritmos e Programação · 2026.2                      |
+| **Ciclo / data**                  |  _Ciclo 09 · 21/10_                                     |
 
 **5a. AVANÇO DO PROCESSO DE REVISÃO — análise técnica de cada etapa:**
 
 | ETAPA DO PROCESSO                                              | RESPONSÁVEL                          | PRAZO | STATUS    | DESVIO / JUSTIFICATIVA                                                                            |
 | -------------------------------------------------------------- | ------------------------------------ | ----- | --------- | ------------------------------------------------------------------------------------------------- |
-| 1. Acessar e analisar o código-fonte do gerenciador de senhas. | Luis Felipe Everton / José Guilherme | 21/10 | Concluída | Foi possível identificar as operações e a estrutura geral do programa                             |
-| 2. Testar a criação e visualização de senhas.                  | Luis Felipe Everton / José Guilherme | 21/10 | Concluída | A geração funciona, mas o programa armazena apenas uma senha por vez.                             |
-| 3. Testar a modificação de uma senha existente.                | Luis Felipe Everton / José Guilherme | 21/10 | Concluída | A alteração funciona para o único registro armazenado, mas depende da comparação exata do título. |
-| 4. Testar a exclusão de uma senha                              | Luis Felipe Everton / José Guilherme | 21/10 | Concluída | A exclusão limpa as variáveis, mas não existe gerenciamento de múltiplos registros.               |
-| 5. Registrar os resultados e encaminhar feedback.              | Luis Felipe Everton / José Guilherme | 21/10 | Concluída | Foram identificadas melhorias relacionadas à estrutura de armazenamento e validação de dados.     |
+| 1.  Acessar e analisar o código-fonte do gerenciador de senhas. |  Luis Felipe Everton / José Guilherme |  21/10 |  Concluída |  Foi possível identificar as operações e a estrutura geral do programa                             |
+| 2.  Testar a criação e visualização de senhas.                  |  Luis Felipe Everton / José Guilherme |  21/10 |  Concluída |  A geração funciona, mas o programa armazena apenas uma senha por vez.                             |
+| 3.  Testar a modificação de uma senha existente.                |  Luis Felipe Everton / José Guilherme |  21/10 |  Concluída |  A alteração funciona para o único registro armazenado, mas depende da comparação exata do título. |
+| 4.  Testar a exclusão de uma senha                              |  Luis Felipe Everton / José Guilherme |  21/10 |  Concluída |  A exclusão limpa as variáveis, mas não existe gerenciamento de múltiplos registros.               |
+| 5.  Registrar os resultados e encaminhar feedback.              |  Luis Felipe Everton / José Guilherme |  21/10 |  Concluída |  Foram identificadas melhorias relacionadas à estrutura de armazenamento e validação de dados.     |
 
 **5b. ANÁLISE DE INSUMOS E CRITÉRIOS DE QUALIDADE:**
 
 | RECURSO            | QTDE PLANEJADA | QTDE UTILIZADA | VARIAÇÃO | JUSTIFICATIVA TÉCNICA                                                     |
 | ------------------ | -------------- | -------------- | -------- | ------------------------------------------------------------------------- |
-| Casos de teste     | 6              | 6              | 0        | Verificar cadastro, consulta, atualização, exclusão e entradas inválidas. |
-| Registros de teste | 3 senhas       | 3 senhas       | 0        | Verificar se o programa consegue gerenciar diferentes senhas.             |
-| Código-fonte       | 1 arquivo      | 1 arquivo      | 0        | Analisar a implementação das operações e identificar problemas na lógica. |
+|  Casos de teste     |  6              |  6              |  0        | Verificar cadastro, consulta, atualização, exclusão e entradas inválidas. |
+|  Registros de teste |  3 senhas       |  3 senhas       |  0        |  Verificar se o programa consegue gerenciar diferentes senhas.             |
+|  Código-fonte       |  1 arquivo      |  1 arquivo      |  0        |  Analisar a implementação das operações e identificar problemas na lógica. |
 
 **5c. CONTROLE DE QUALIDADE:**
-- **Critério ou norma técnica:** funcionamento das quatro operações do CRUD, consistência dos registros, validação das entradas e capacidade de armazenar diferentes senhas.
-- **A solução atende?** Parcialmente 
+- **Critério ou norma técnica:**  funcionamento das quatro operações do CRUD, consistência dos registros, validação das entradas e capacidade de armazenar diferentes senhas.
+- **A solução atende?**  Parcialmente 
 
 **5d. GESTÃO DE RISCOS:**
-- **Risco:** perda dos registros cadastrados e comportamento inesperado diante de entradas inválidas.
-- **Estratégia de mitigação:** utilizar uma estrutura de dados, como uma lista de dicionários, para armazenar múltiplas senhas e seus respectivos títulos. Fazer a validação de entradas com estruturas condicionais e tratamento de exceções utilizando try/except.
+- **Risco:**  perda dos registros cadastrados e comportamento inesperado diante de entradas inválidas.
+- **Estratégia de mitigação:**  utilizar uma estrutura de dados, como uma lista de dicionários, para armazenar múltiplas senhas e seus respectivos títulos. Fazer a validação de entradas com estruturas condicionais e tratamento de exceções utilizando try/except.
 
 **5e. RASTREABILIDADE DAS DECISÕES TÉCNICAS — COM VÍNCULO AO CONTEÚDO:**
 
 | DATA     | DECISÃO TÉCNICA                                               | RESP.   | OBJETO DE CONHECIMENTO MOBILIZADO            | FUNDAMENTAÇÃO / REFERÊNCIA                                                   |
 | -------- | ------------------------------------------------------------- | ------- | -------------------------------------------- | ---------------------------------------------------------------------------- |
-| 21/10/26 | Identificar a limitação do armazenamento de apenas uma senha. | Revisor | Variáveis e Estruturas de Dados              | Atribuições sucessivas sobrescrevem os valores anteriores.                   |
-| 21/10/26 | Recomendar validação das entradas numéricas.                  | Revisor | Conversão de tipos e tratamento de exceções. | int() pode gerar ValueError quando recebe texto incompatível.\|              |
-| 21/10/26 | Recomendar uma estrutura para armazenar múltiplos registros.  | Revisor | Listas e dicionários.                        | Uma Lista ou dicionário permite organizar vários registros e seus atributos. |
+|  21/10/26 |  Identificar a limitação do armazenamento de apenas uma senha. |  Revisor |  Variáveis e Estruturas de Dados              |  Atribuições sucessivas sobrescrevem os valores anteriores.                   |
+|  21/10/26 |  Recomendar validação das entradas numéricas.                  |  Revisor |  Conversão de tipos e tratamento de exceções. |  int() pode gerar ValueError quando recebe texto incompatível.\|              |
+|  21/10/26 |  Recomendar uma estrutura para armazenar múltiplos registros.  |  Revisor |  Listas e dicionários.                        |  Uma Lista ou dicionário permite organizar vários registros e seus atributos. |
 | 21/10/26 | _…_                                                           | Revisor | _…_                                          | _…_                                                                          |
 | 21/10/26 | _…_                                                           | Revisor | _…_                                          | _…_                                                                          |
 
@@ -621,13 +621,13 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 10 — 28/10
-1. **Desafio do ciclo (em 1 frase):**  Aprender como modularizar um programa por meio de funções, separando funcionalidades em blocos menores para melhorar a organização, reutilização e manutenção do código.
-2. **O que implementei (commits / arquivos / links):** Organização das operações da Agenda de Contatos em funções específicas, como cadastro, consulta, atualização, exclusão e exibição dos contatos, buscando reduzir a repetição de código e centralizar as responsabilidades.
-3. **Objeto(s) de conhecimento mobilizado(s):**  Definição e chamada de funções, parâmetros, argumentos, retorno de valores (return), escopo de variáveis, modularização e princípio de responsabilidade das funções.
-4. **Desvio ou erro encontrado + causa técnica:** Utilizei uma variável fora do escopo, gerando NameError.
-5. **Decisão de ajuste + fonte:**  Usei return para guardar o valor gerado pela função em uma variável que usarei depois. Referência: Curso em Vídeo - Funções
+1. **Desafio do ciclo (em 1 frase):**   Aprender como modularizar um programa por meio de funções, separando funcionalidades em blocos menores para melhorar a organização, reutilização e manutenção do código.
+2. **O que implementei (commits / arquivos / links):**  Organização das operações da Agenda de Contatos em funções específicas, como cadastro, consulta, atualização, exclusão e exibição dos contatos, buscando reduzir a repetição de código e centralizar as responsabilidades.
+3. **Objeto(s) de conhecimento mobilizado(s):**   Definição e chamada de funções, parâmetros, argumentos, retorno de valores (return), escopo de variáveis, modularização e princípio de responsabilidade das funções.
+4. **Desvio ou erro encontrado + causa técnica:**  Utilizei uma variável fora do escopo, gerando NameError.
+5. **Decisão de ajuste + fonte:**   Usei return para guardar o valor gerado pela função em uma variável que usarei depois. Referência: Curso em Vídeo - Funções
 6. **Feedback recebido e o que mudei:** _…_
-7. **Próximo passo:** Entender o funcionamento da recursividade, analisando como uma função pode chamar a si própria e como a condição de parada evita chamadas infinitas.
+7. **Próximo passo:**  Entender o funcionamento da recursividade, analisando como uma função pode chamar a si própria e como a condição de parada evita chamadas infinitas.
 
 ## 🔵 CICLO 11 — 04/11 — Recursividade
 
@@ -643,35 +643,33 @@ Cada ciclo tem sua própria seção abaixo, já com o modelo. Se precisar de esp
 </details>
 
 #### Registro do Ciclo 11 — 04/11
-1. **Desafio do ciclo (em 1 frase):** Aprender o mecanismo da recursividade e como uma função pode realizar chamadas a si própria até atingir uma condição de parada.
-2. **O que implementei (commits / arquivos / links):**  Não apliquei nada que usasse recursividade no meu CRUD final.
-3. **Objeto(s) de conhecimento mobilizado(s):** Não apliquei nada que usasse recursividade no meu CRUD final.
-4. **Desvio ou erro encontrado + causa técnica:** Não apliquei nada que usasse recursividade no meu CRUD final.
-5. **Decisão de ajuste + fonte:** Não apliquei nada que usasse recursividade no meu CRUD final.
-6. **Feedback recebido e o que mudei:** Não apliquei nada que usasse recursividade no meu CRUD final.
-7. **Próximo passo:** Refatorar completamente o código, deixando-o mais limpo
+1. **Desafio do ciclo (em 1 frase):**  Aprender o mecanismo da recursividade e como uma função pode realizar chamadas a si própria até atingir uma condição de parada.
+2. **O que implementei (commits / arquivos / links):**   Não apliquei nada que usasse recursividade no meu CRUD final.
+3. **Objeto(s) de conhecimento mobilizado(s):**  Não apliquei nada que usasse recursividade no meu CRUD final.
+4. **Desvio ou erro encontrado + causa técnica:**  Não apliquei nada que usasse recursividade no meu CRUD final.
+5. **Decisão de ajuste + fonte:**  Não apliquei nada que usasse recursividade no meu CRUD final.
+6. **Feedback recebido e o que mudei:**  Não apliquei nada que usasse recursividade no meu CRUD final.
+7. **Próximo passo:**  Refatorar completamente o código, deixando-o mais limpo
 ### 🧩 CAMPO 06 — Próximos passos para a defesa
 *AV Qualis — Grupo 3 | Individual | Quinta 26/11, 23h59*
 
 **6a. Decisão técnica que defendo com plena autonomia — o que aprendi que é exclusivamente meu e não consigo transferir para nenhum colega:**
 
-> Defendo a utilização de funções para dividir o programa em responsabilidades menores, em vez de concentrar toda a lógica em um único bloco de código. A modularização facilita a leitura, a identificação de erros e a manutenção da aplicação, além de permitir reutilizar funcionalidades sem duplicar instruções. Essa decisão está relacionada aos conceitos de abstração, modularização e coesão, pois cada função pode representar uma operação específica do sistema.
+>  Defendo a utilização de funções para dividir o programa em responsabilidades menores, em vez de concentrar toda a lógica em um único bloco de código. A modularização facilita a leitura, a identificação de erros e a manutenção da aplicação, além de permitir reutilizar funcionalidades sem duplicar instruções. Essa decisão está relacionada aos conceitos de abstração, modularização e coesão, pois cada função pode representar uma operação específica do sistema.
 
 **6b. Lacuna técnica e plano de ação para saná-la:**
 
-- **Lacuna:** Ainda preciso aprofundar o aprendizado sobre tratamento de exceções e validação de entradas, principalmente quando o usuário fornece dados incompatíveis com o tipo esperado ou quando uma operação tenta acessar um registro inexistente.
-- **Plano de ação (passos e datas):**  
+- **Lacuna:**  Ainda preciso aprofundar o aprendizado sobre tratamento de exceções e validação de entradas, principalmente quando o usuário fornece dados incompatíveis com o tipo esperado ou quando uma operação tenta acessar um registro inexistente.
+- **Plano de ação (passos e datas):**  Não tive um plano de ação definido.
 **6c. Pergunta que a banca pode fazer — com resposta fundamentada (mínimo 5 linhas):**
 
-- **Pergunta:**  Como você garantiria que a operação de atualização de um contato não alterasse um registro incorreto e que o programa não encerrasse inesperadamente quando o usuário fornecesse um identificador inexistente?
+- **Pergunta:**   Como você garantiria que a operação de atualização de um contato não alterasse um registro incorreto e que o programa não encerrasse inesperadamente quando o usuário fornecesse um identificador inexistente?
 - **Resposta:**
 
-> Realizaria uma busca com loops para localizar o contato por um critério único antes de realizar a atualização. Caso o contato não fosse encontrado, o programa deve informar que o registro é inexistente. Essa validação reduziria a possibilidade de inconsistências
+>  Realizaria uma busca com loops para localizar o contato por um critério único antes de realizar a atualização. Caso o contato não fosse encontrado, o programa deve informar que o registro é inexistente. Essa validação reduziria a possibilidade de inconsistências. Dessa forma, a validação dos dados e o controle de fluxo reduzem a possibilidade de inconsistências, relacionando os conceitos de estruturas de dados, busca, condicionais e tratamento de exceções.
 
-Dessa forma, a validação dos dados e o controle de fluxo reduzem a possibilidade de inconsistências, relacionando os conceitos de estruturas de dados, busca, condicionais e tratamento de exceções.
-
-**Objeto de conhecimento mobilizado:** Busca em estruturas de dados, validação de dados, estruturas condicionais e tratamento de exceções.
-**Fonte:** Curso Em Vídeo - Aulas de Listas 1 e 2 e Aulas de Dicionário
+**Objeto de conhecimento mobilizado:**  Busca em estruturas de dados, validação de dados, estruturas condicionais e tratamento de exceções.
+**Fonte:**  Curso Em Vídeo - Aulas de Listas 1 e 2 e Aulas de Dicionário
 
 ## 🔵 CICLO 12 — 11/11 — Refatoração e qualidade de código
 
@@ -689,19 +687,18 @@ Dessa forma, a validação dos dados e o controle de fluxo reduzem a possibilida
 </details>
 
 #### Registro do Ciclo 12 — 11/11
-1. **Desafio do ciclo (em 1 frase):** Aprender como a refatoração e as práticas de qualidade de código contribuem para melhorar a legibilidade, organização e manutenção de uma aplicação sem comprometer seu comportamento.
-2. **O que implementei (commits / arquivos / links):** Análise da estrutura do CRUD de Agenda de Contatos, identificando possíveis melhorias na organização das funções, nomenclatura de variáveis, redução de código repetido e clareza da lógica de execução.
-3. **Objeto(s) de conhecimento mobilizado(s):**  Refatoração, legibilidade, modularização e reutilização de código.
+1. **Desafio do ciclo (em 1 frase):**  Aprender como a refatoração e as práticas de qualidade de código contribuem para melhorar a legibilidade, organização e manutenção de uma aplicação sem comprometer seu comportamento.
+2. **O que implementei (commits / arquivos / links):**  Análise da estrutura do CRUD de Agenda de Contatos, identificando possíveis melhorias na organização das funções, nomenclatura de variáveis, redução de código repetido e clareza da lógica de execução.
+3. **Objeto(s) de conhecimento mobilizado(s):**   Refatoração, legibilidade, modularização e reutilização de código.
 4. **Desvio ou erro encontrado + causa técnica:** _…_
-5. **Decisão de ajuste + fonte:**  Declarei uma função para um bloco(parte do código) maior do que deveria e como consequência causou confusão.
-6. **Feedback recebido e o que mudei:**  Refatorar o código em pequenas funções, evitando um bloco gigante com apenas uma ou 2. Após o feedback dividi cada funcionalidade do CRUD em pequenas funções, só precisando chamar cada uma de acordo com a entrada do usuário no final.
-7. **Próximo passo:**  Desenvolver maior autonomia na análise de código, aplicando critérios de qualidade, testes e modularização para tornar os programas mais confiáveis e fáceis de manter.
+5. **Decisão de ajuste + fonte:**   Declarei uma função para um bloco(parte do código) maior do que deveria e como consequência causou confusão.
+6. **Feedback recebido e o que mudei:**   Refatorar o código em pequenas funções, evitando um bloco gigante com apenas uma ou 2. Após o feedback dividi cada funcionalidade do CRUD em pequenas funções, só precisando chamar cada uma de acordo com a entrada do usuário no final.
+7. **Próximo passo:**   Desenvolver maior autonomia na análise de código, aplicando critérios de qualidade, testes e modularização para tornar os programas mais confiáveis e fáceis de manter.
 
 ### 🧩 CAMPO 05 — Registro de Revisão por Pares (revisão nº 2)
-
 | | |
 |---|---|
-| **Autor do CRUD revisado** | _nome_ |
+| **Autor do CRUD revisado** | Não revisei outro CRUD...|
 | **Repositório revisado** | _link_ |
 | **Revisor** | _seu nome_ |
 | **Ciclo / data** | _Ciclo 12 · 11/11_ |
@@ -749,23 +746,23 @@ Dessa forma, a validação dos dados e o controle de fluxo reduzem a possibilida
 
 **7a. O que eu pensava no início do ciclo (com base no Campo 01 — registrar a hipótese inicial e os objetos de conhecimento que achava conhecer):**
 
-> No início da disciplina, meu conhecimento sobre programação era mais limitado à compreensão básica da sintaxe e à construção de algoritmos simples. Eu ainda precisava aprofundar meu entendimento sobre como as estruturas de dados, os mecanismos de controle de fluxo e a organização do código se relacionam para formar um programa funcional. Minha compreensão sobre a identificação, prevenção e correção de erros também estava em desenvolvimento.
+>  No início da disciplina, meu conhecimento sobre programação era mais limitado à compreensão básica da sintaxe e à construção de algoritmos simples. Eu ainda precisava aprofundar meu entendimento sobre como as estruturas de dados, os mecanismos de controle de fluxo e a organização do código se relacionam para formar um programa funcional. Minha compreensão sobre a identificação, prevenção e correção de erros também estava em desenvolvimento.
 
 **7b. O que aprendi — conceitos, princípios ou relações técnicas que não dominava no início e que agora consigo explicar com precisão (mínimo 3 objetos de conhecimento):**
 
 | OBJETO DE CONHECIMENTO                     | O QUE EU NÃO DOMINAVA                                                                                       | O QUE APRENDI E CONSIGO DEMONSTRAR                                                                                                                | EVIDÊNCIA (campo do Logbook onde aparece) |
 | ------------------------------------------ | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| Estruturas de dados (listas e dicionários) | Como organizar registros e acessar elementos de maneira eficiente e estruturada.                            | Aprendi como listas e dicionários armazenam informações, permitem acesso a elementos e possibilitam operações de inserção, atualização e remoção. | Ciclos 07, 08 e 09                        |
-| Funções e modularização                    | Como dividir um programa em blocos menores sem concentrar toda a lógica em pouquíssimos fluxos de execução. | Aprendi a utilizar funções para separar responsabilidades, reutilizar código e organizar melhor a lógica da aplicação.                            | Ciclo 10                                  |
-| Recursividade                              | Como uma função pode chamar a si mesma e com o as chamadas são encerradas.                                  | Compreendi a relação entre caso base, chamada recursiva e pilha de execução, assim como os riscos de não estabelecer uma condição de parada.      | Ciclo 11                                  |
+|  Estruturas de dados (listas e dicionários) |  Como organizar registros e acessar elementos de maneira eficiente e estruturada.                            |  Aprendi como listas e dicionários armazenam informações, permitem acesso a elementos e possibilitam operações de inserção, atualização e remoção. | Ciclos 07, 08 e 09                        |
+|  Funções e modularização                    |  Como dividir um programa em blocos menores sem concentrar toda a lógica em pouquíssimos fluxos de execução. |  Aprendi a utilizar funções para separar responsabilidades, reutilizar código e organizar melhor a lógica da aplicação.                            | Ciclo 10                                  |
+| Recursividade                              |  Como uma função pode chamar a si mesma e com o as chamadas são encerradas.                                  |  Entendi a relação entre caso base, chamada recursiva e pilha de execução, assim como os riscos de não estabelecer uma condição de parada.      | Ciclo 11                                  |
 |                                            |                                                                                                             |                                                                                                                                                   |                                           |
 
 **7c. Conceitos que precisei corrigir ao longo do ciclo — onde eu estava equivocado e o que o corrigiu (Fechamento Teórico, pesquisa, Peer Review, arguição):**
 
-1. **Equívoco:** Achar que uma operação de atualização ou exclusão poderia ser realizada diretamente sobre um índice sem verificar se o registro existe. — **Correção:** Entendi a necessidade de realizar uma busca e validar a existência do registro antes de executar a operação, evitando erros de indexação e alterações indevidas.
-   **O que corrigiu:** Partes de manipulação de listas, busca de registros e análise de situações em que o elemento procurado não existe.
-2. **Equívoco:** Pensar que uma função recursiva continuaria funcionando corretamente apenas por realizar chamadas a si própria(Não usei no CRUD final, mas foi algo que aprendi) — **Correção:** Aprendi que a recursividade exige um caso base que encerre as chamadas e que cada chamada deve avançar em direção a esse caso. Sem isso, pode ocorrer o esgotamento do limite de recursão.
-   **O que corrigiu:** Estudo da recursividade, análise de casos base e observação do comportamento das chamadas durante a execução
+1. **Equívoco:**  Achar que uma operação de atualização ou exclusão poderia ser realizada diretamente sobre um índice sem verificar se o registro existe. — **Correção:**  Entendi a necessidade de realizar uma busca e validar a existência do registro antes de executar a operação, evitando erros de indexação e alterações indevidas.
+   **O que corrigiu:**  Partes de manipulação de listas, busca de registros e análise de situações em que o elemento procurado não existe.
+2. **Equívoco:**  Pensar que uma função recursiva continuaria funcionando corretamente apenas por realizar chamadas a si própria(Não usei no CRUD final, mas foi algo que aprendi) — **Correção:**  Aprendi que a recursividade exige um caso base que encerre as chamadas e que cada chamada deve avançar em direção a esse caso. Sem isso, pode ocorrer o esgotamento do limite de recursão.
+   **O que corrigiu:**  Estudo da recursividade, análise de casos base e observação do comportamento das chamadas durante a execução
 
 **7d. Transferência — como este aprendizado se aplica a um contexto diferente do problema trabalhado (ao menos 1 exemplo concreto da área de formação):**
 
